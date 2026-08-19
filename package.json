@@ -1,0 +1,12 @@
+{
+  "name": "event-driven-prototype",
+  "version": "1.0.0",
+  "description": "Chạy tất cả các service cùng một lúc",
+  "scripts": {
+    "install-all": "npm install --prefix client && npm install --prefix server && npm install --prefix consumers && npm install",
+    "dev": "concurrently -n \"WEB,API,EMAIL,STATS,SYNC\" -c \"bgBlue.bold,bgGreen.bold,bgYellow.bold,bgMagenta.bold,bgRed.bold\" \"npm run dev --prefix client\" \"node server/server.js\" \"node consumers/consumer-email.js\" \"node consumers/consumer-stats.js\" \"node consumers/consumer-sync.js\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

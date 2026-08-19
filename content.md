@@ -1,0 +1,2 @@
+1. Phản ứng nhanh (Asynchronous): Người dùng bấm "Đặt hàng", hệ thống chỉ cần ghi nhận event là thành công ngay, không bắt người dùng phải chờ hệ thống thực hiện trừ tiền, kiểm tra kho, gửi email xong xuôi mới báo thành công.
++ Fan-out: Đăng bài Facebook  Bạn viết 1 bài status (sự kiện) rồi ấn Đăng. Hệ thống của Facebook sẽ tự động nhân bản bài viết đó và "tỏa ra" (fan-out) tới bảng tin của tất cả bạn bè đang theo dõi bạn. Mỗi người bạn xem bài viết đó và phản ứng một kiểu khác nhau (người thả tim, người bình luận, người lờ đi).
